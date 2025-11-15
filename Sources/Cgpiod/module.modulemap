@@ -1,0 +1,11 @@
+//
+//  module.modulemap
+//
+//  Copyright © 2025 Nick Nallick. Licensed under the MIT License.
+//
+
+module Cgpiod [system] {
+    header "/usr/include/gpiod.h"
+    link "gpiod"
+    export *
+}
